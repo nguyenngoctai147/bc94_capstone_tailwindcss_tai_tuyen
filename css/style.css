@@ -37,3 +37,24 @@ h6 {
   font-style: normal;
   font-variation-settings: "wdth" 100;
 }
+
+#header__main nav ul li {
+  padding-bottom: 4px;
+}
+
+#header__main nav ul li.active {
+  border-bottom: 2px solid #fa709a;
+}
+
+#header__main nav ul li:hover a {
+  color: #fa709a;
+}
+
+.item-box-sec-2 img {
+    height: 24px;
+    object-fit: fill;
+}
+
+.list__section-3 li {
+  color: #000;
+}
