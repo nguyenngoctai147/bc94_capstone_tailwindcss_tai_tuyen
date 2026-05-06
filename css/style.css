@@ -58,3 +58,61 @@ h6 {
 .list__section-3 li {
   color: #000;
 }
+
+.avatar {
+  transform: translate(0, 10px) !important;
+}
+
+.mySwiper .swiper-pagination-bullet {
+  width: 13px;
+  height: 13px;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+    background: #F44336;
+}
+
+#CTA__section .content {
+  background: linear-gradient(to bottom, #fa709a, #fee140 );
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 70px;
+  border-bottom-right-radius: 70px;
+}
+
+#footer__main {
+  background-color: #dddddd7a;
+}
+
+.social ul li a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 50%;
+  transition: all 0.5s;
+}
+
+.social ul li:hover a {
+  background-color: #F44336;
+}
+
+.social ul li:hover i {
+  color: #fff;
+}
+
+.menu__footer ul li a {
+  transition: all 0.5s;
+}
+
+.menu__footer ul li a:hover {
+  color: #fa709a;
+  text-decoration: underline;
+}
+
+.footer__bottom {
+  border-top: 1px solid #ddd;
+}
